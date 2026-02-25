@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 .description {
   background-color: yellow;
 }
